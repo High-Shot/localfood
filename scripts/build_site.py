@@ -62,7 +62,12 @@ listings = [l for l in json.load(open(os.path.join(ROOT, 'data/listings.json')))
             if l['status'] != 'retired' and l.get('lat')]
 MONTH_NUM = date.today().month
 MONTH_NAME = MONTHS[MONTH_NUM - 1]
-ready_now = lambda l: [p for p in l['products'] if p in SEASON and MONTH_NUM in SEASON[p]]
+# Red tags only for short harvest windows; long-season products (shrimp, greens,
+# flowers) are always in season somewhere and a red tag on them says nothing.
+# Mirrors READY_MAX_MONTHS in assets/app.js.
+READY_MAX_MONTHS = 4
+ready_now = lambda l: [p for p in l['products'] if p in SEASON and MONTH_NUM in SEASON[p]
+                       and len(SEASON[p]) <= READY_MAX_MONTHS]
 
 # GitHub Pages serves everything with max-age=600. Without a version stamp a
 # visitor who loaded the site shortly before a deploy gets new HTML with cached
@@ -158,7 +163,7 @@ def card(l, show_town=True):
     else:
         tags = ''.join('<span class="tag muted">%s</span>' % e(CAT_LABEL.get(c, c))
                        for c in l['categories'][:2])
-    hours = e(l['hours']) if l['hours'] else 'Hours not posted &mdash; call first'
+    hours = e(l['hours']) if l['hours'] else ('Hours not posted. Call ahead.' if l.get('phone') else 'Hours not posted.')
     hours_cls = '' if l['hours'] else ' callfirst'
     town = '%s, %s County, %s' % (e(l['city']), e(l['county']), st(l)) if show_town else e(l['county']) + ' County, ' + st(l)
     upick = '<span class="upick">U-pick</span>' if 'upick' in l['categories'] else ''
@@ -245,9 +250,20 @@ for l in listings:
             '@type': 'OfferCatalog', 'name': f"Sold at {l['name']}",
             'itemListElement': [{'@type': 'Offer', 'itemOffered': {'@type': 'Product', 'name': p}}
                                 for p in items]}
-    # Hours are free text in the data and will not parse to schema's format
-    # reliably, so they are published as page content only, never as invalid
-    # openingHours. Fix this when listings.json carries structured hours.
+    # Structured hours (hand-checked or conservatively parsed) publish as
+    # openingHoursSpecification. Seasonal schedules are left out: schema.org
+    # wants exact validFrom/validThrough dates, and month windows are estimates.
+    hs = l.get('hours_structured')
+    if hs and hs.get('weekly') and not hs.get('open_months'):
+        dayname = {'mon': 'Monday', 'tue': 'Tuesday', 'wed': 'Wednesday', 'thu': 'Thursday',
+                   'fri': 'Friday', 'sat': 'Saturday', 'sun': 'Sunday'}
+        spec = []
+        for dk in ('mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'):
+            for rng in hs['weekly'].get(dk, []):
+                spec.append({'@type': 'OpeningHoursSpecification', 'dayOfWeek': 'https://schema.org/' + dayname[dk],
+                             'opens': rng[0], 'closes': rng[1]})
+        if spec:
+            biz['openingHoursSpecification'] = spec
     biz = {k: v for k, v in biz.items() if v is not None}
 
     trail = [('Gulf Coast Farm', BASE + '/'),

@@ -305,7 +305,49 @@ body.doc .shell { height: auto; min-height: 100dvh; }
   margin: 7px 0 0; font-size: 12.5px; color: var(--muted);
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
-.hours.callfirst { color: var(--ready-deep); font-weight: 600; }
+.hours.callfirst { color: #7d5a05; font-weight: 600; }
+
+/* Open-now line, computed from structured hours. Green for open, amber for
+   opening later today, ink for closed. Never red: red is ready-this-month. */
+.ostat { margin: 7px 0 0; font-size: 12.5px; color: var(--muted); }
+.ostat b { font-weight: 700; margin-right: 3px; }
+.ostat.s-open b { color: var(--head); }
+.ostat.s-later b { color: #7d5a05; }
+.ostat.s-closed b, .ostat.s-out b { color: var(--ink); }
+.ostat.big, .hours.big { font-size: 14.5px; margin: 10px 0 0; -webkit-line-clamp: unset; display: block; }
+
+/* Card: the whole card opens the detail through a stretched button; Directions
+   and Call sit above it as real links. */
+.card { position: relative; }
+.cardopen {
+  position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%;
+  background: transparent; border: 0; padding: 0; cursor: pointer; border-radius: 4px;
+}
+.cardopen:focus-visible { outline: 2.5px solid var(--head); outline-offset: -2px; }
+.cacts { position: relative; z-index: 1; display: flex; gap: 8px; margin-top: 9px; }
+.cact {
+  font-family: 'Big Shoulders Display', 'Public Sans', sans-serif;
+  text-transform: uppercase; font-weight: 700; letter-spacing: .07em; font-size: 14px;
+  color: var(--tc); text-decoration: none; border: 1.5px solid var(--tc); border-radius: 3px;
+  padding: 5px 12px; min-height: 34px; display: inline-flex; align-items: center; background: var(--card);
+}
+.cact:hover { background: var(--tc); color: #fff; }
+
+/* Cluster bubbles: neutral ink so they never read as a listing type. */
+.clus {
+  display: flex; align-items: center; justify-content: center; border-radius: 50%;
+  background: rgba(255,255,255,.95); color: var(--ink); border: 2px solid var(--ink);
+  box-shadow: 0 1px 4px rgba(0,0,0,.35);
+  font-family: 'Big Shoulders Display', 'Public Sans', sans-serif; font-weight: 800; font-size: 15px;
+}
+
+.showall {
+  font: inherit; font-family: 'Public Sans', sans-serif; text-transform: none; letter-spacing: 0;
+  font-size: 12.5px; font-weight: 600; background: none; border: 0; padding: 4px 0; cursor: pointer;
+  color: var(--head-deep); text-decoration: underline; text-underline-offset: 3px;
+}
+.keybtn, .m-only { display: none; }
+.searchrow .filtertoggle { display: none; }
 .go {
   display: inline-block; margin-top: 8px;
   font-family: 'Big Shoulders Display', 'Public Sans', sans-serif;
@@ -399,7 +441,7 @@ a.card { text-decoration: none; color: inherit; }
   font-weight: 700; color: var(--muted);
 }
 .cells dd { margin: 0; font-size: 13.5px; line-height: 1.4; }
-.cells dd.flag { color: var(--ready-deep); font-weight: 600; }
+.cells dd.flag { color: #7d5a05; font-weight: 600; }
 .fine { font-size: 11.5px; color: var(--muted); line-height: 1.5; margin-top: 14px; }
 
 /* ===========================================================================
@@ -478,12 +520,13 @@ footer.site .inner { max-width: 1600px; margin: 0 auto; }
    Phone: the panel becomes a drag sheet
    =========================================================================== */
 @media (max-width: 860px) {
-  .band { padding: 9px 15px; }
-  .band h1, .band .wordmark { font-size: 26px; }
+  /* Slim band: the map is the page. The add link moves to the sheet footer. */
+  .band { padding: 7px 14px; border-bottom-width: 3px; }
+  .band h1, .band .wordmark { font-size: 23px; white-space: nowrap; }
   .band .brand { gap: 8px; }
-  .band .brand-mark { width: 34px; height: 34px; flex-basis: 34px; }
-  .band .tagline { font-size: 11px; margin-top: 2px; }
-  .band .add { font-size: 13px; padding: 5px 10px; white-space: normal; text-align: center; line-height: 1.1; }
+  .band .brand-mark { width: 28px; height: 28px; flex-basis: 28px; }
+  .band .tagline, .band .add { display: none; }
+  .m-only { display: inline; }
 
   .panel {
     left: 0; right: 0; bottom: 0; top: auto; width: auto; height: var(--sheet);
@@ -491,41 +534,58 @@ footer.site .inner { max-width: 1600px; margin: 0 auto; }
     box-shadow: 0 -8px 32px -10px rgba(20,23,26,.4);
     transition: height 280ms var(--ease);
   }
-  .grab { display: block; flex: 0 0 auto; padding: 8px 0 4px; cursor: grab; touch-action: none; border: 0; background: none; width: 100%; }
+  .grab { display: block; flex: 0 0 auto; padding: 8px 0 5px; cursor: grab; touch-action: none; border: 0; background: none; width: 100%; }
   .grab::before { content: ''; display: block; width: 38px; height: 4px; border-radius: 4px; background: #c3c8cc; margin: 0 auto; }
+  .sheet-peek .pfoot { display: none; }
 
-  /* The zoom stack owns the top right, so the legend takes the left. */
-  .legend { right: auto; left: 10px; bottom: auto; top: 10px; font-size: 10.5px; padding: 7px 9px; gap: 4px; }
+  /* Legend lives behind a Key button so it stops covering a quarter of the map. */
+  .keybtn {
+    display: block; position: absolute; left: 10px; top: 10px; z-index: 610;
+    font-family: 'Big Shoulders Display', 'Public Sans', sans-serif;
+    text-transform: uppercase; font-weight: 700; letter-spacing: .08em; font-size: 13px;
+    background: rgba(255,255,255,.95); color: var(--ink); border: 1.5px solid var(--ink);
+    border-radius: 3px; padding: 5px 10px; cursor: pointer;
+  }
+  .keybtn[aria-expanded="true"] { background: var(--ink); color: #fff; }
+  .legend { display: none; right: auto; left: 10px; bottom: auto; top: 44px; font-size: 11px; padding: 7px 9px; gap: 4px; }
+  .stage.key-open .legend { display: grid; }
   /* OSM attribution is a licence requirement, and the sheet was sitting on it. */
   .leaflet-bottom.leaflet-right { bottom: calc(var(--sheet) - 4px); transition: bottom 280ms var(--ease); }
 
-  .phead { padding: 6px 14px 10px; }
-  .season .month { font-size: 20px; }
-  .season .lede { font-size: 11.5px; }
-  .plates { margin-top: 7px; }
-  .flabel { margin: 9px 0 3px; }
-  .plate { font-size: 12px; padding: 4px 9px; }
-  .searchrow { margin-top: 8px; }
-  .searchrow input { padding: 8px 10px; }
-  .near { font-size: 14px; padding: 7px 11px; }
-  .count { padding: 7px 14px 6px; font-size: 14px; }
-  .plist { padding: 8px 11px 20px; gap: 7px; }
+  /* Sheet header: search first, then the month and its chips on one row. */
+  .phead {
+    padding: 0 12px 8px; display: grid; grid-template-columns: auto minmax(0, 1fr);
+    column-gap: 9px; align-items: center; touch-action: pan-x;
+  }
+  .searchrow { order: -1; grid-column: 1 / -1; margin-top: 0; gap: 6px; }
+  .season { grid-column: 1; margin-top: 8px; touch-action: auto; }
+  .season .month { font-size: 18px; }
+  .season .lede { display: none; }
+  #seasonPlates { grid-column: 2; margin-top: 8px; }
+  .filterbar, .filterblock { grid-column: 1 / -1; }
+  .plate { font-size: 12.5px; padding: 5px 9px; }
+  .search input { padding: 9px 30px 9px 10px; }
+  .near { font-size: 14px; padding: 8px 10px; }
+  .searchrow .filtertoggle { display: block; flex: 0 0 auto; font-size: 13px; padding: 8px 10px; }
+  .searchrow .filtertoggle::after { content: none; }
+  .count { padding: 7px 14px 6px; font-size: 14px; touch-action: pan-x; }
+  .plist { padding: 8px 11px 20px; gap: 8px; }
   .card { padding: 10px 12px; }
   .card h3 { font-size: 16px; }
-  .detail { padding: 10px 14px 24px; }
+  .detail { padding: 6px 14px 24px; }
+  .detail .back { margin-bottom: 8px; }
   .page { padding: 20px 15px 52px; }
   .page .big { font-size: 25px; }
 
   /* Collapsible filter panel: chips wrap so all are visible when open. */
-  .filterbar { display: flex; gap: 10px; align-items: center; margin-top: 9px; }
-  .filterblock { display: none; margin-top: 9px; }
+  .filterbar { display: flex; gap: 10px; align-items: center; margin-top: 2px; }
+  .filterbar:has(.clearall[hidden]) { display: none; }
+  .filterblock { display: none; margin-top: 6px; }
   .filterblock.open { display: block; }
   .filterblock .plates {
     flex-wrap: wrap; overflow: visible; padding-bottom: 0;
     -webkit-mask-image: none; mask-image: none;
   }
-  .season { touch-action: none; }
-  .grab { padding: 10px 0 6px; }
 }
 
 @media (max-width: 360px) {

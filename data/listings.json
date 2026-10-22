@@ -156,7 +156,50 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/2027",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday - Saturday 8:00 a.m. - 5:00 p.m."
+    }
   },
   {
     "id": "b-s-bees",
@@ -232,7 +275,54 @@
     "name": "Baldwin Blueberries",
     "county": "Baldwin",
     "city": "Loxley",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ]
+      },
+      "open_months": [
+        5,
+        6,
+        7
+      ],
+      "source": "parsed",
+      "parsed_from": "7 am to noon Monday through Saturday, mid May through early July."
+    }
   },
   {
     "id": "bama-wagyu",
@@ -312,7 +402,32 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/1735",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "14:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday and Friday from 2:00pm - 6:00pm and Saturday from 10:00am - 2:00pm."
+    }
   },
   {
     "id": "bayou-cora-farms-llc",
@@ -432,7 +547,50 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/2026",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "7:00 a.m. to 5:00 p.m. Monday through Saturday"
+    }
   },
   {
     "id": "bon-secour-fisheries",
@@ -585,7 +743,20 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/113",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "sat": [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Year-round Saturdays 9:00 a.m. to 2:00 p.m."
+    }
   },
   {
     "id": "coastal-honey-farm",
@@ -1004,7 +1175,56 @@
     "name": "Loxley Farm Market",
     "county": "Baldwin",
     "city": "Loxley",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "09:00",
+            "17:30"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "17:30"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "17:30"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "17:30"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "17:30"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "17:30"
+          ]
+        ],
+        "sun": [
+          [
+            "09:00",
+            "17:30"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday to Sunday 9 a.m. to 5:30 p.m."
+    }
   },
   {
     "id": "lyrene-s-blueberry-farm",
@@ -1043,7 +1263,54 @@
     "name": "Lyrene's Blueberry Farm",
     "county": "Baldwin",
     "city": "Fairhope",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ]
+      },
+      "open_months": [
+        5,
+        6,
+        7
+      ],
+      "source": "hand-checked",
+      "parsed_from": "Monday through Saturday 7 am to noon, Fridays until 7 pm, roughly early May through late July."
+    }
   },
   {
     "id": "mckenzie-farms-llc",
@@ -1121,7 +1388,36 @@
     "name": "Meadowlark Farms of Fairhope",
     "county": "Baldwin",
     "city": "Fairhope",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "fri": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "14:00"
+          ]
+        ],
+        "sun": [
+          [
+            "13:00",
+            "17:00"
+          ]
+        ]
+      },
+      "open_months": [
+        5,
+        6,
+        7
+      ],
+      "source": "hand-checked",
+      "parsed_from": "Blueberries mid May to mid July. Fri and Sat 7 am to 2 pm, Sun 1 to 5 pm, weekdays by appointment. Verify on Facebook."
+    }
   },
   {
     "id": "norden-sons",
@@ -1561,7 +1857,44 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/144",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday: 8:00 AM - 5:00 PM Tuesday: 8:00 AM - 5:00 PM Wednesday: 8:00 AM - 5:00 PM Thursday: 8:00 AM - 5:00 PM Friday: 8:00 AM - 5:00 PM Saturday: CLOSED Sunday: CLOSED"
+    }
   },
   {
     "id": "southern-farms-honey",
@@ -1599,7 +1932,44 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/58",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday: 9:00 AM - 5:00 PM Tuesday: 9:00 AM - 5:00 PM Wednesday: 9:00 AM - 5:00 PM Thursday: 9:00 AM - 5:00 PM Friday: 9:00 AM - 5:00 PM Saturday: CLOSED Sunday: CLOSED"
+    }
   },
   {
     "id": "underwood-pecan-farm",
@@ -1642,7 +2012,50 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/1030",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday - Saturday: 9:00 a.m.- 5:00 p.m."
+    }
   },
   {
     "id": "warrior-legacy-ranch",
@@ -1881,7 +2294,50 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/549",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "tue": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "sun": [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday: Closed Tues. – Sat.: 10am – 5pm Sunday: 12pm – 4pm"
+    }
   },
   {
     "id": "betty-s-berry-farm",
@@ -1920,7 +2376,60 @@
     "name": "Betty's Berry Farm",
     "county": "Mobile",
     "city": "Wilmer",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "tue": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "wed": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "thu": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "fri": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "sat": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ],
+        "sun": [
+          [
+            "06:00",
+            "22:00"
+          ]
+        ]
+      },
+      "open_months": [
+        5,
+        6,
+        7
+      ],
+      "source": "parsed",
+      "parsed_from": "Self-serve 6 am to 10 pm, seven days, May 15 to July 15."
+    }
   },
   {
     "id": "blue-moon-farm",
@@ -1998,7 +2507,54 @@
     "name": "Brannan Blueberry Brae",
     "county": "Mobile",
     "city": "Mobile",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ]
+      },
+      "open_months": [
+        5,
+        6,
+        7
+      ],
+      "source": "parsed",
+      "parsed_from": "Late May through early July, Monday through Saturday 7 am to 1 pm."
+    }
   },
   {
     "id": "c-4-cattle-co-llc",
@@ -2191,7 +2747,32 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/2103",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "tue": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Tuesday, Thursday and Saturday 7:00 a.m. to 7:00 p.m."
+    }
   },
   {
     "id": "dees-pecan-company",
@@ -2405,7 +2986,56 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/678",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "16:00"
+          ]
+        ],
+        "sun": [
+          [
+            "12:00",
+            "16:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday - Saturday 9:00 a.m. to 4:00 p.m. Sunday 12:00 - 4:00 p.m."
+    }
   },
   {
     "id": "ken-buck-farms",
@@ -2448,7 +3078,50 @@
     "name": "Ken Buck Farms",
     "county": "Mobile",
     "city": "Irvington",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "hand-checked",
+      "parsed_from": "Monday to Saturday 8 a.m. to 5 p.m., closed Sunday. Peaches late May to June, corn and peas in summer, pecans and satsumas November to December."
+    }
   },
   {
     "id": "l-j-homestead",
@@ -2567,7 +3240,26 @@
     "name": "Market in the Park",
     "county": "Mobile",
     "city": "Mobile",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "sat": [
+          [
+            "07:30",
+            "12:00"
+          ]
+        ]
+      },
+      "open_months": [
+        5,
+        6,
+        7,
+        10,
+        11
+      ],
+      "source": "hand-checked",
+      "parsed_from": "Saturdays 7:30 am to noon. Spring: May 4 through July 6. Fall: October 11 through November 15."
+    }
   },
   {
     "id": "mimi-poppy-place-llc",
@@ -2680,7 +3372,44 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/2096",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Mon 09:00 am – 05:00 pm Tue 09:00 am – 05:00 pm Wed 09:00 am – 05:00 pm Thu 09:00 am – 05:00 pm Fri 09:00 am – 05:00 pm Sat Closed Sun Closed"
+    }
   },
   {
     "id": "oak-hill-produce",
@@ -2807,7 +3536,50 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/85",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday-Saturday 8:00 a.m.-7:00 p.m."
+    }
   },
   {
     "id": "prichard-farmers-market",
@@ -2945,7 +3717,25 @@
     "name": "Saraland Farmers Market",
     "county": "Mobile",
     "city": "Saraland",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "tue": [
+          [
+            "15:00",
+            "18:00"
+          ]
+        ]
+      },
+      "open_months": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "source": "parsed",
+      "parsed_from": "Tuesdays 3 to 6 pm, late April through late July."
+    }
   },
   {
     "id": "sessions-farm-market",
@@ -3002,7 +3792,50 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/422",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "07:30",
+            "17:30"
+          ]
+        ],
+        "tue": [
+          [
+            "07:30",
+            "17:30"
+          ]
+        ],
+        "wed": [
+          [
+            "07:30",
+            "17:30"
+          ]
+        ],
+        "thu": [
+          [
+            "07:30",
+            "17:30"
+          ]
+        ],
+        "fri": [
+          [
+            "07:30",
+            "17:30"
+          ]
+        ],
+        "sat": [
+          [
+            "07:30",
+            "17:30"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "hand-checked",
+      "parsed_from": "7:30 - 5:30 Monday - Saturday"
+    }
   },
   {
     "id": "shiloh-avenue-farmers-market",
@@ -3114,7 +3947,32 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/984",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "fri": [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ],
+        "sun": [
+          [
+            "09:00",
+            "15:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Friday - Sunday: 9:00 a.m. - 3:00 p.m."
+    }
   },
   {
     "id": "sweet-martha-s-family-farmacy",
@@ -3254,7 +4112,50 @@
     "source": "Sweet Grown Alabama directory",
     "source_url": "https://www.sweetgrownalabama.org/sga-members/2025",
     "last_verified": "2026-09-02",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday-Friday 7:00 a.m. - 3:00 p.m. Saturday 7:00 a.m. - 12:00 p.m."
+    }
   },
   {
     "id": "atmore-farmers-market",
@@ -3292,7 +4193,32 @@
     "source": "Alabama Farmers Market Authority 2026 location map and redemption sites list",
     "source_url": "https://agi.alabama.gov/farmersmarket/locations/farmers-market-location-map/",
     "last_verified": "2026-09-04",
-    "certified_organic": false
+    "certified_organic": false,
+    "hours_structured": {
+      "weekly": {
+        "tue": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Tue, Thu, Sat 7am-5pm, year round"
+    }
   },
   {
     "id": "dogwood-hills-farm-market",
@@ -3330,7 +4256,32 @@
     "source": "Alabama Farmers Market Authority 2026 farm stand map and redemption sites list",
     "source_url": "https://agi.alabama.gov/farmersmarket/locations/farmers-stand-location-map/",
     "last_verified": "2026-09-04",
-    "certified_organic": false
+    "certified_organic": false,
+    "hours_structured": {
+      "weekly": {
+        "thu": [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Thursday and Friday 1 p.m. to 6 p.m.; Saturday 11 a.m. to 5 p.m."
+    }
   },
   {
     "id": "brewton-choo-choo-farmers-market",
@@ -3412,7 +4363,20 @@
     "source": "Downtown Improvement Board (market operator)",
     "source_url": "https://downtownpensacola.com/palafox/about-palafox-market",
     "last_verified": "2026-09-03",
-    "certified_organic": false
+    "certified_organic": false,
+    "hours_structured": {
+      "weekly": {
+        "sat": [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Saturdays 9 a.m. to 2 p.m., year round"
+    }
   },
   {
     "id": "the-farm-fbf-pensacola",
@@ -3451,7 +4415,44 @@
     "source": "Santa Rosa County (FL) WIC/FMNP market list and The Farm website",
     "source_url": "https://www.thefarmofpensacola.com/",
     "last_verified": "2026-09-03",
-    "certified_organic": false
+    "certified_organic": false,
+    "hours_structured": {
+      "weekly": {
+        "wed": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Wednesday to Saturday 9 a.m. to 5 p.m., Sunday 10 a.m. to 5 p.m."
+    }
   },
   {
     "id": "steves-farm-walnut-hill",
@@ -3488,7 +4489,50 @@
     "source": "Steve's Farm website and Visit Pensacola directory",
     "source_url": "https://www.visitpensacola.com/directory/steves-farm-and-market/",
     "last_verified": "2026-09-04",
-    "certified_organic": false
+    "certified_organic": false,
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "17:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday through Saturday 8 a.m. to 5 p.m."
+    }
   },
   {
     "id": "wendt-farm-nursery",
@@ -3526,7 +4570,30 @@
     "source": "Santa Rosa County (FL) WIC/FMNP market list and Wendt Farm and Nursery website",
     "source_url": "https://wendtfarmandnursery.com/",
     "last_verified": "2026-09-03",
-    "certified_organic": false
+    "certified_organic": false,
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ]
+      },
+      "open_months": [
+        6,
+        7,
+        8
+      ],
+      "source": "parsed",
+      "parsed_from": "Mon 9am-5pm & Sat 9am-2pm, Jun-Aug"
+    }
   },
   {
     "id": "the-market-of-pace",
@@ -3572,7 +4639,20 @@
     "source": "Santa Rosa County tourism calendar and market Facebook page",
     "source_url": "https://www.getrelaxing.com/event/the-market-of-pace/2026-11-07/",
     "last_verified": "2026-09-04",
-    "certified_organic": false
+    "certified_organic": false,
+    "hours_structured": {
+      "weekly": {
+        "sat": [
+          [
+            "09:00",
+            "13:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Saturdays 9 a.m. to 1 p.m."
+    }
   },
   {
     "id": "arc-santa-rosa-farm",
@@ -3692,7 +4772,27 @@
     "source": "Florida Dept. of Agriculture and 2026 National Farmers Market Directory listing",
     "source_url": "https://www.fdacs.gov/Consumer-Resources/Buy-Fresh-From-Florida/Community-Farmers-Markets/The-Market-at-Saint-Monica-s",
     "last_verified": "2026-09-04",
-    "certified_organic": false
+    "certified_organic": false,
+    "hours_structured": {
+      "weekly": {
+        "sat": [
+          [
+            "08:00",
+            "13:00"
+          ]
+        ]
+      },
+      "open_months": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source": "parsed",
+      "parsed_from": "Saturdays 8 a.m. to 1 p.m., May through October."
+    }
   },
   {
     "id": "the-market-of-milton",
@@ -3730,7 +4830,20 @@
     "source": "Santa Rosa County tourism calendar",
     "source_url": "https://www.getrelaxing.com/events/month/",
     "last_verified": "2026-09-04",
-    "certified_organic": false
+    "certified_organic": false,
+    "hours_structured": {
+      "weekly": {
+        "thu": [
+          [
+            "17:00",
+            "20:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Thursdays 5 p.m. to 8 p.m."
+    }
   },
   {
     "id": "navarre-farmers-market-combs-of-honey",
@@ -3774,7 +4887,20 @@
     "source": "Santa Rosa County tourism calendar and market Facebook page",
     "source_url": "https://www.getrelaxing.com/event/navarre-farmers-market-combs-of-honey/2026-09-12/",
     "last_verified": "2026-09-04",
-    "certified_organic": false
+    "certified_organic": false,
+    "hours_structured": {
+      "weekly": {
+        "sat": [
+          [
+            "09:00",
+            "13:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Saturdays, typically 9 a.m. to 1 p.m.; confirm current hours before visiting."
+    }
   },
   {
     "id": "mason-hills-farm",
@@ -4196,7 +5322,20 @@
     "source": "Hancock County Chamber 2026 calendar and Mississippi Market Bulletin",
     "source_url": "https://www.hancockchamber.org/assets/pdf/POTB_2025_RS/",
     "last_verified": "2026-09-04",
-    "state": "MS"
+    "state": "MS",
+    "hours_structured": {
+      "weekly": {
+        "sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Saturdays 8 a.m. to noon, year round."
+    }
   },
   {
     "id": "diamondhead-farmers-market",
@@ -4286,7 +5425,26 @@
     "source": "City of Biloxi",
     "source_url": "https://biloxi.ms.us/residents/parks-recreation/programs/farmers-market/",
     "last_verified": "2026-09-04",
-    "state": "MS"
+    "state": "MS",
+    "hours_structured": {
+      "weekly": {
+        "tue": [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "13:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Tuesdays and Thursdays 7 a.m. to 1 p.m., weather permitting."
+    }
   },
   {
     "id": "gulfport-harbor-farmers-market",
@@ -4376,7 +5534,20 @@
     "source": "Mississippi Department of Agriculture and 2026 market directory",
     "source_url": "https://agnet.mdac.ms.gov/agManage/uploads/1524.pdf",
     "last_verified": "2026-09-04",
-    "state": "MS"
+    "state": "MS",
+    "hours_structured": {
+      "weekly": {
+        "sat": [
+          [
+            "08:00",
+            "12:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Saturdays 8 a.m. to noon, year round."
+    }
   },
   {
     "id": "pass-market",
@@ -4422,7 +5593,20 @@
     "source": "City of Pass Christian and current market directory",
     "source_url": "https://pass-christian.com/event/pass-market-located-at-war-memorial-park/",
     "last_verified": "2026-09-04",
-    "state": "MS"
+    "state": "MS",
+    "hours_structured": {
+      "weekly": {
+        "sat": [
+          [
+            "09:00",
+            "13:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Saturdays 9 a.m. to 1 p.m., year round; check current posts before visiting."
+    }
   },
   {
     "id": "florence-gardens-farmers-market",
@@ -4514,7 +5698,20 @@
     "source": "City of D'Iberville",
     "source_url": "https://diberville.ms.us/departments/parks-recreation/",
     "last_verified": "2026-09-04",
-    "state": "MS"
+    "state": "MS",
+    "hours_structured": {
+      "weekly": {
+        "sat": [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Saturdays 9 a.m. to 2 p.m., year round."
+    }
   },
   {
     "id": "ocean-springs-fresh-market",
@@ -4564,7 +5761,20 @@
     "source": "Ocean Springs Chamber 2026 calendar and Visit Mississippi",
     "source_url": "https://oceanspringschamber.com/ocean-springs-chamber-main-street-annouces-2026-community-calendar-of-events/",
     "last_verified": "2026-09-04",
-    "state": "MS"
+    "state": "MS",
+    "hours_structured": {
+      "weekly": {
+        "sat": [
+          [
+            "09:00",
+            "13:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Saturdays 9 a.m. to 1 p.m., year round, rain or shine."
+    }
   },
   {
     "id": "vancleave-farmers-market",
@@ -4690,7 +5900,50 @@
     "source": "Green Acres Creamery website",
     "source_url": "https://www.greenacrescreamery.net/",
     "last_verified": "2026-09-04",
-    "state": "MS"
+    "state": "MS",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday through Friday 1 to 6 p.m.; Saturday 11 a.m. to 6 p.m."
+    }
   },
   {
     "id": "merts-satsumas",
@@ -5116,7 +6369,50 @@
     "source": "Desporte Seafood website and Mississippi Gulf Fresh Seafood",
     "source_url": "https://desportesseafood.com/",
     "last_verified": "2026-09-04",
-    "state": "MS"
+    "state": "MS",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "07:00",
+            "12:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "15:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday 7 a.m. to noon; Tuesday through Friday 7 a.m. to 5 p.m.; Saturday 7 a.m. to 3 p.m."
+    }
   },
   {
     "id": "gulf-fresh-seafood",
@@ -5420,7 +6716,50 @@
     "source": "Quality Poultry & Seafood website",
     "source_url": "https://qpsbiloxi.com/",
     "last_verified": "2026-09-04",
-    "state": "MS"
+    "state": "MS",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "16:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday through Friday 7 a.m. to 5 p.m.; Saturday 7 a.m. to 4 p.m."
+    }
   },
   {
     "id": "southern-gem-oyster",
@@ -5497,7 +6836,56 @@
     "source": "Bozo's website and Mississippi Gulf Fresh Seafood",
     "source_url": "https://mybozos.com/",
     "last_verified": "2026-09-04",
-    "state": "MS"
+    "state": "MS",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday through Saturday 8 a.m. to 8 p.m.; Sunday 8 a.m. to 6 p.m."
+    }
   },
   {
     "id": "eagle-point-oyster-co",
@@ -5753,7 +7141,50 @@
     "source": "Alabama Farmers Market Authority 2026 farm stand map and redemption sites list",
     "source_url": "https://agi.alabama.gov/farmersmarket/locations/farmers-stand-location-map/",
     "last_verified": "2026-09-04",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday through Friday 9 a.m. to 5 p.m.; Saturday 8 a.m. to 2 p.m."
+    }
   },
   {
     "id": "perdido-river-meats",
@@ -5789,7 +7220,50 @@
     "source": "Perdido River Meats website",
     "source_url": "https://perdidorivermeats.com/",
     "last_verified": "2026-09-04",
-    "state": "AL"
+    "state": "AL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "17:30"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "14:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Monday through Friday 8 a.m. to 5:30 p.m.; Saturday 8 a.m. to 2 p.m.; closed Sunday."
+    }
   },
   {
     "id": "ricochet-farm",
@@ -5870,7 +7344,20 @@
     "source": "Visit Pensacola farmers market directory",
     "source_url": "https://www.visitpensacola.com/things-to-do/shopping/farmer-markets/",
     "last_verified": "2026-09-04",
-    "state": "FL"
+    "state": "FL",
+    "hours_structured": {
+      "weekly": {
+        "sun": [
+          [
+            "11:30",
+            "15:30"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Sundays 11:30 a.m. to 3:30 p.m."
+    }
   },
   {
     "id": "baileys-produce-nursery",
@@ -6090,7 +7577,56 @@
     "source": "Joe Patti's Seafood website",
     "source_url": "https://joepattis.com/contact-us/",
     "last_verified": "2026-09-04",
-    "state": "FL"
+    "state": "FL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "08:00",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "08:00",
+            "18:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Sunday through Wednesday 8 a.m. to 6 p.m.; Thursday through Saturday 8 a.m. to 7 p.m."
+    }
   },
   {
     "id": "marias-fresh-seafood-market",
@@ -6317,7 +7853,50 @@
     "source": "Holland Farms website",
     "source_url": "https://www.hollandfarmsonline.com/",
     "last_verified": "2026-09-04",
-    "state": "FL"
+    "state": "FL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "hand-checked",
+      "parsed_from": "Farm store Monday through Saturday 9 a.m. to 6 p.m.; closed Sunday. Seasonal event hours may differ."
+    }
   },
   {
     "id": "sweet-season-farms",
@@ -6441,7 +8020,20 @@
     "source": "Santa Rosa County tourism calendar",
     "source_url": "https://www.getrelaxing.com/events/month/",
     "last_verified": "2026-09-04",
-    "state": "FL"
+    "state": "FL",
+    "hours_structured": {
+      "weekly": {
+        "sat": [
+          [
+            "09:00",
+            "14:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Saturdays 9 a.m. to 2 p.m., rain or shine."
+    }
   },
   {
     "id": "navarre-seafood-market",
@@ -6518,7 +8110,50 @@
     "source": "Where Y'at Seafood Market website",
     "source_url": "https://whereyatseafood.com/",
     "last_verified": "2026-09-04",
-    "state": "FL"
+    "state": "FL",
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "wed": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "thu": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "fri": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "sat": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        "sun": [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "source": "parsed",
+      "parsed_from": "Wednesday through Monday 11 a.m. to 8 p.m.; closed Tuesday."
+    }
   },
   {
     "id": "local-lettuce-heads-farm",
