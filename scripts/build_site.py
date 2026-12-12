@@ -62,7 +62,12 @@ listings = [l for l in json.load(open(os.path.join(ROOT, 'data/listings.json')))
             if l['status'] != 'retired' and l.get('lat')]
 MONTH_NUM = date.today().month
 MONTH_NAME = MONTHS[MONTH_NUM - 1]
-ready_now = lambda l: [p for p in l['products'] if p in SEASON and MONTH_NUM in SEASON[p]]
+# Red tags only for short harvest windows; long-season products (shrimp, greens,
+# flowers) are always in season somewhere and a red tag on them says nothing.
+# Mirrors READY_MAX_MONTHS in assets/app.js.
+READY_MAX_MONTHS = 4
+ready_now = lambda l: [p for p in l['products'] if p in SEASON and MONTH_NUM in SEASON[p]
+                       and len(SEASON[p]) <= READY_MAX_MONTHS]
 
 # GitHub Pages serves everything with max-age=600. Without a version stamp a
 # visitor who loaded the site shortly before a deploy gets new HTML with cached
@@ -158,7 +163,7 @@ def card(l, show_town=True):
     else:
         tags = ''.join('<span class="tag muted">%s</span>' % e(CAT_LABEL.get(c, c))
                        for c in l['categories'][:2])
-    hours = e(l['hours']) if l['hours'] else 'Hours not posted &mdash; call first'
+    hours = e(l['hours']) if l['hours'] else ('Hours not posted. Call ahead.' if l.get('phone') else 'Hours not posted.')
     hours_cls = '' if l['hours'] else ' callfirst'
     town = '%s, %s County, %s' % (e(l['city']), e(l['county']), st(l)) if show_town else e(l['county']) + ' County, ' + st(l)
     upick = '<span class="upick">U-pick</span>' if 'upick' in l['categories'] else ''
@@ -245,9 +250,20 @@ for l in listings:
             '@type': 'OfferCatalog', 'name': f"Sold at {l['name']}",
             'itemListElement': [{'@type': 'Offer', 'itemOffered': {'@type': 'Product', 'name': p}}
                                 for p in items]}
-    # Hours are free text in the data and will not parse to schema's format
-    # reliably, so they are published as page content only, never as invalid
-    # openingHours. Fix this when listings.json carries structured hours.
+    # Structured hours (hand-checked or conservatively parsed) publish as
+    # openingHoursSpecification. Seasonal schedules are left out: schema.org
+    # wants exact validFrom/validThrough dates, and month windows are estimates.
+    hs = l.get('hours_structured')
+    if hs and hs.get('weekly') and not hs.get('open_months'):
+        dayname = {'mon': 'Monday', 'tue': 'Tuesday', 'wed': 'Wednesday', 'thu': 'Thursday',
+                   'fri': 'Friday', 'sat': 'Saturday', 'sun': 'Sunday'}
+        spec = []
+        for dk in ('mon', 'tue', 'wed', 'thu', 'fri', 'sat', 'sun'):
+            for rng in hs['weekly'].get(dk, []):
+                spec.append({'@type': 'OpeningHoursSpecification', 'dayOfWeek': 'https://schema.org/' + dayname[dk],
+                             'opens': rng[0], 'closes': rng[1]})
+        if spec:
+            biz['openingHoursSpecification'] = spec
     biz = {k: v for k, v in biz.items() if v is not None}
 
     trail = [('Gulf Coast Farm', BASE + '/'),
@@ -286,7 +302,7 @@ for l in listings:
 </dl>
 {('<p class="browse"><b>Also listed under</b> ' + cat_links + '</p>') if cat_links else ''}
 <p><a href="{PATH}/submit.html?id={e(l['id'])}&mode=update">Own this listing or see an error? Send an update.</a></p>
-<p class="fine">Source: {e(l['source'])}. Last checked {e(l['last_verified'])}. Hours and availability change with the season; confirm before you go.</p>
+
 </div>
 <section class="more">
 <h2>More near {e(l['city'])}</h2>
@@ -388,7 +404,7 @@ about += ('''<nav class="crumb"><a href="{P}/">All listings</a> &rsaquo; About</
 <h2>Where it covers</h2>
 <p>Coverage is stated as named counties, not a distance from wherever you happen to be standing, because the site does not track your location. Right now that is eight counties: Mobile, Baldwin, and Escambia in Alabama; Escambia and Santa Rosa in Florida; and Hancock, Harrison, and Jackson in Mississippi. It started in Mobile and Baldwin and is working outward along the Gulf Coast.</p>
 <h2>Where the listings come from</h2>
-<p>Every listing records where its information came from and the date it was last checked. You can see both at the bottom of each place&rsquo;s page. Listings we have not been able to confirm are marked <span class="unconf">Unconfirmed</span> and left on the map rather than hidden, so you can judge for yourself and call ahead. Hours, seasons, and whether a place is even open this year all change, so treat everything here as a starting point and confirm before you drive out.</p>
+<p>Listings we have not been able to confirm are marked <span class="unconf">Unconfirmed</span> and left on the map rather than hidden, so you can judge for yourself and call ahead. Hours, seasons, and whether a place is even open this year all change, so treat everything here as a starting point and confirm before you drive out.</p>
 <p>What a place shows as ready this month comes from typical Gulf Coast harvest windows, which shift with the weather. The site does not rank places or call anything the best. It tells you what is out there and lets the map do the sorting.</p>
 <h2>Who runs it</h2>
 <p>It is built and kept up by one person on the Gulf Coast, by hand, in spare time. That is also why your help matters.</p>

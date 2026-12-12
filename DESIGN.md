@@ -124,8 +124,13 @@ phone book.
 
 ### Phone
 
-The panel becomes a bottom sheet at ≤860px, with three detents (16 / 54 / 88 dvh)
-driven by `--sheet`. Drag the handle or tap to cycle; the map invalidates size and
+The panel becomes a bottom sheet at ≤860px, with three detents (peek
+max(176px, 22dvh) / 46dvh / 92dvh) driven by `--sheet`. Peek shows search, the
+month row and the count. The band drops its tagline and Add link on phones (Add
+moves to the sheet footer), and the legend sits behind a Key button. The list
+shows only places inside the visible map ("N in view", with Show all); filter,
+season and search changes re-fit the map to all matches first. Pins cluster
+below zoom 12 (Leaflet.markercluster from cdnjs). Drag the handle or tap to cycle; the map invalidates size and
 re-fits on each change. Opening a detail from the collapsed detent raises the
 sheet automatically.
 
@@ -188,8 +193,15 @@ decoration and should not be traded away for tidiness.
 
 - Unconfirmed listings show an `Unconfirmed` badge on the card and a bordered
   notice in the detail. They are never hidden by default; the visitor opts in.
-- Missing hours read "Hours not posted — call first" in `--ready-deep`, never
-  blank and never invented.
+- Missing hours read "Hours not posted. Call ahead." (or "Hours not posted."
+  when there is no phone) in amber `#7d5a05`, never blank and never invented.
+  Red stays reserved for ready this month, and only for crops whose window is
+  four months or shorter (READY_MAX_MONTHS); shrimp, greens and flowers are
+  always in season somewhere, so they do not ring.
+- Open now / Closed now / Opens 8 am lines come only from `hours_structured`
+  (hand-checked or parsed by scripts/parse_hours.py, which refuses nth-weekday,
+  appointment and month-less seasonal schedules). Green for open, amber for
+  opening later today, ink for closed. Computed on Central time.
 - Withheld addresses read "(exact location not published)" and their pins are
   dashed.
 - Source and last-checked date appear at the foot of every detail and listing page.
