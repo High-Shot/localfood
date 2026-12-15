@@ -1,0 +1,54 @@
+# Rebuilds the generated pages on the 1st of each month, so "in season this
+# month" is right and the build-drift check does not fail on the month change.
+#
+# Commits straight to main, which publishes the site. It only re-runs
+# scripts/build_site.py; it never changes data/listings.json.
+#
+# Run it by hand from the Actions tab (Run workflow) at any time.
+
+name: monthly-rebuild
+
+on:
+  schedule:
+    - cron: "17 10 1 * *" # 1st of the month, 4:17 AM CST / 5:17 AM CDT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: monthly-rebuild
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Regenerate the static surface
+        run: SITE_DOMAIN=gulfcoastfarm.com SITE_PATH= python3 scripts/build_site.py
+
+      - name: Commit and publish if pages changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          git add -A
+          # sitemap.xml gets today's date on every build. Alone, that is not a change.
+          if git diff --cached --quiet -- . ':(exclude)sitemap.xml'; then
+            echo "Pages are already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Monthly rebuild: in-season pages for $(date +'%B %Y')"
+          git push origin HEAD:main
+          # Pushes made with the workflow token do not start a Pages build, so ask for one.
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds"
