@@ -8197,5 +8197,888 @@
     "last_verified": "2026-09-04",
     "added": "2026-09-04",
     "state": "AL"
+  },
+  {
+    "id": "b-and-b-pecan-company-fairhope",
+    "name": "B & B Pecan Company",
+    "type": "farm",
+    "county": "Baldwin",
+    "city": "Fairhope",
+    "address": "16193 Greeno Road",
+    "zip": "36532",
+    "lat": 30.4594,
+    "lng": -87.88627,
+    "pin_precision": "exact",
+    "categories": [
+      "nuts",
+      "pantry",
+      "baked"
+    ],
+    "crops": [
+      {
+        "crop": "pecans"
+      },
+      {
+        "crop": "candy"
+      },
+      {
+        "crop": "baked-goods"
+      }
+    ],
+    "description": "Pecan farm and retail shop on Greeno Road south of Fairhope selling its own pecans in shell, cracked, halves and pieces, plus candied pecans, pecan pies and gift tins. Buy at the shop or order online for shipping.",
+    "phone": "(251) 928-9031",
+    "email": null,
+    "website": "https://www.pecangifts.com/",
+    "facebook": "https://www.facebook.com/p/B-B-Pecan-Company-100064274396389/",
+    "instagram": null,
+    "tiktok": null,
+    "hours": "Mon 9am-5pm; Tue 9am-5pm; Wed 9am-5pm; Thu 9am-5pm; Fri 9am-5pm. Also open Saturday 9 am to 5 pm from October through April. Closed Saturdays May through September and closed Sundays.",
+    "how_to_buy": [
+      "Farm stand",
+      "Online orders"
+    ],
+    "sells_at": "",
+    "certified_organic": false,
+    "status": "live",
+    "source": "B & B Pecan Company website",
+    "source_url": "https://www.pecangifts.com/",
+    "last_verified": "2026-09-29",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": [
+      "Pecans",
+      "Candy/Confections",
+      "Baked Goods"
+    ],
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ]
+      },
+      "note": "Also open Saturday 9 am to 5 pm from October through April. Closed Saturdays May through September and closed Sundays.",
+      "verified": "2026-09-29"
+    }
+  },
+  {
+    "id": "green-and-groovy-microgreens-and-ferments-foley",
+    "name": "Green & Groovy Microgreens and Ferments",
+    "type": "farm",
+    "county": "Baldwin",
+    "city": "Foley",
+    "address": null,
+    "zip": null,
+    "lat": 30.40659,
+    "lng": -87.6836,
+    "pin_precision": "town",
+    "categories": [
+      "vegetables",
+      "pantry"
+    ],
+    "crops": [
+      {
+        "crop": "microgreens"
+      },
+      {
+        "crop": "pickles"
+      }
+    ],
+    "description": "Grows microgreens including speckled pea, sunflower, radish and broccoli and makes fermented vegetables, microgreen finishing salts and microgreen powders. Sells Saturdays at the Coastal Alabama Farmers and Fishermens Market in Foley, and the microgreens are also stocked at Magnolia Meat and Grocery.",
+    "phone": "(251) 850-8823",
+    "email": null,
+    "website": "https://greenandgroovy.com/",
+    "facebook": "https://www.facebook.com/108451031598586",
+    "instagram": "https://www.instagram.com/hhsanctuaryfarm",
+    "tiktok": null,
+    "hours": "",
+    "how_to_buy": [
+      "Farmers market",
+      "Retail stores"
+    ],
+    "sells_at": "Coastal Alabama Farmers and Fishermens Market, Foley, Saturdays",
+    "certified_organic": false,
+    "status": "live",
+    "source": "Green & Groovy Microgreens and Ferments website",
+    "source_url": "https://greenandgroovy.com/",
+    "last_verified": "2026-09-29",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": [
+      "Microgreens",
+      "Acidified Foods* (Pickles, Salsas, Relishes)"
+    ]
+  },
+  {
+    "id": "lillian-farms-pumpkin-patch-lillian",
+    "name": "Lillian Farms Pumpkin Patch",
+    "type": "farm",
+    "county": "Baldwin",
+    "city": "Lillian",
+    "address": "14183 County Road 93",
+    "zip": "36549",
+    "lat": 30.43168,
+    "lng": -87.46362,
+    "pin_precision": "exact",
+    "categories": [
+      "vegetables"
+    ],
+    "crops": [
+      {
+        "crop": "pumpkins",
+        "months": [
+          9,
+          10,
+          11
+        ]
+      }
+    ],
+    "description": "Seasonal pumpkin patch run by Lillian Cattle Company, selling pumpkins alongside hayrides, two mazes and a corn pit. Open Fridays through Sundays from late September to the start of November.",
+    "phone": null,
+    "email": null,
+    "website": null,
+    "facebook": "https://www.facebook.com/LillianFarmsPumpkinPatch/",
+    "instagram": null,
+    "tiktok": null,
+    "hours": "Fri 9am-6pm; Sat 9am-6pm; Sun 1pm-6pm. Pumpkin patch season. The 2025 season ran September 20 to November 1.",
+    "how_to_buy": [
+      "Farm stand"
+    ],
+    "sells_at": "",
+    "certified_organic": false,
+    "status": "live",
+    "source": "Sweet Grown Alabama, Fall Fun Grows on Sweet Grown Alabama Farms",
+    "source_url": "https://www.sweetgrownalabama.org/posts/2025/08/27/fallfun",
+    "last_verified": "2026-09-29",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": [
+      "Pumpkins"
+    ],
+    "hours_structured": {
+      "weekly": {
+        "fri": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "sun": [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ]
+      },
+      "open_months": [
+        9,
+        10,
+        11
+      ],
+      "note": "Pumpkin patch season. The 2025 season ran September 20 to November 1.",
+      "verified": "2026-09-29"
+    }
+  },
+  {
+    "id": "nature-nine-farms",
+    "name": "Nature Nine Farms",
+    "type": "farm",
+    "county": "Baldwin",
+    "city": "Magnolia Springs",
+    "address": null,
+    "zip": null,
+    "lat": 30.39964,
+    "lng": -87.7761,
+    "pin_precision": "town",
+    "categories": [
+      "chicken",
+      "pork",
+      "eggs",
+      "vegetables"
+    ],
+    "crops": [
+      {
+        "crop": "chicken"
+      },
+      {
+        "crop": "pork"
+      },
+      {
+        "crop": "eggs"
+      }
+    ],
+    "description": "Pasture based farm in south Baldwin County raising free range chicken, forest raised pork and eggs without antibiotics, hormones or synthetic pesticides. Order online and collect at one of the farm's local pickup points; they do not ship.",
+    "phone": "(251) 978-9710",
+    "email": "sperkins@natureninefarms.com",
+    "website": "https://natureninefarms.com",
+    "facebook": "https://www.facebook.com/natureninefarms",
+    "instagram": "https://www.instagram.com/nature_nine_farms",
+    "tiktok": null,
+    "hours": "",
+    "how_to_buy": [
+      "Online orders",
+      "Call ahead"
+    ],
+    "sells_at": "",
+    "certified_organic": false,
+    "status": "live",
+    "source": "Nature Nine Farms website",
+    "source_url": "https://natureninefarms.com",
+    "last_verified": "2026-09-29",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": [
+      "Chicken",
+      "Pork",
+      "Eggs"
+    ]
+  },
+  {
+    "id": "bay-minette-growers-market-bay-minette",
+    "name": "Bay Minette Growers' Market",
+    "type": "market",
+    "county": "Baldwin",
+    "city": "Bay Minette",
+    "address": "956 S US Hwy 31",
+    "zip": "36507",
+    "lat": 30.88975,
+    "lng": -87.76135,
+    "pin_precision": "exact",
+    "categories": [
+      "vegetables",
+      "fruit",
+      "nuts"
+    ],
+    "crops": [],
+    "description": "City run growers market where vendors sell fresh fruit, vegetables and nuts they grew themselves. Open seven days a week, 7am to 7pm.",
+    "phone": "(251) 580-1619",
+    "email": null,
+    "website": "https://bayminette.gov/services/growers-market",
+    "facebook": null,
+    "instagram": null,
+    "tiktok": null,
+    "hours": "Mon 7am-7pm; Tue 7am-7pm; Wed 7am-7pm; Thu 7am-7pm; Fri 7am-7pm; Sat 7am-7pm; Sun 7am-7pm. Open seven days a week from 7 a.m. to 7 p.m.",
+    "how_to_buy": [
+      "Farmers market"
+    ],
+    "sells_at": "",
+    "certified_organic": false,
+    "status": "live",
+    "source": "City of Bay Minette Growers' Market page",
+    "source_url": "https://bayminette.gov/services/growers-market",
+    "last_verified": "2026-09-29",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": [],
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "tue": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "wed": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "thu": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "fri": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "sat": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ],
+        "sun": [
+          [
+            "07:00",
+            "19:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "note": "Open seven days a week from 7 a.m. to 7 p.m.",
+      "verified": "2026-09-29"
+    }
+  },
+  {
+    "id": "blalock-seafood-specialty-market-gulf-shores",
+    "name": "Blalock Seafood & Specialty Market",
+    "type": "seafood",
+    "county": "Baldwin",
+    "city": "Gulf Shores",
+    "address": "1911 Gulf Shores Pkwy",
+    "zip": "36542",
+    "lat": 30.27257,
+    "lng": -87.68749,
+    "pin_precision": "exact",
+    "categories": [
+      "seafood",
+      "pantry"
+    ],
+    "crops": [
+      {
+        "crop": "shrimp"
+      },
+      {
+        "crop": "gulf-fish"
+      },
+      {
+        "crop": "oysters"
+      }
+    ],
+    "description": "Retail seafood market selling Gulf shrimp, royal reds, tuna and oysters, plus house made shrimp bisque and smoked tuna dip. Also carries seasonings, dry rubs and cheese.",
+    "phone": "(251) 968-5811",
+    "email": "info@blalockseafoodgulfshores.com",
+    "website": "https://www.blalockseafoodgulfshores.com/",
+    "facebook": "https://www.facebook.com/BlalocksSeafood",
+    "instagram": null,
+    "tiktok": null,
+    "hours": "",
+    "how_to_buy": [
+      "Retail market"
+    ],
+    "sells_at": "",
+    "certified_organic": false,
+    "status": "live",
+    "source": "Blalock Seafood & Specialty Market website",
+    "source_url": "https://www.blalockseafoodgulfshores.com/",
+    "last_verified": "2026-09-29",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": [
+      "Saltwater Shrimp",
+      "Gulf Fish",
+      "Oysters"
+    ]
+  },
+  {
+    "id": "blalock-seafood-specialty-market-orange-beach",
+    "name": "Blalock Seafood & Specialty Market",
+    "type": "seafood",
+    "county": "Baldwin",
+    "city": "Orange Beach",
+    "address": "24822 Canal Rd",
+    "zip": "36561",
+    "lat": 30.29028,
+    "lng": -87.60171,
+    "pin_precision": "exact",
+    "categories": [
+      "seafood"
+    ],
+    "crops": [
+      {
+        "crop": "shrimp"
+      },
+      {
+        "crop": "oysters"
+      }
+    ],
+    "description": "Retail seafood market selling shrimp, crab, fish and oysters, with a second store in Gulf Shores. Also sells wholesale to restaurants.",
+    "phone": "(251) 974-5811",
+    "email": null,
+    "website": "https://blalockseafood.net",
+    "facebook": null,
+    "instagram": null,
+    "tiktok": null,
+    "hours": "",
+    "how_to_buy": [
+      "Retail market"
+    ],
+    "sells_at": "",
+    "certified_organic": false,
+    "status": "live",
+    "source": "Alabama Dept of Conservation aquaculture page, Processor of the Month",
+    "source_url": "https://aquaculture.alabama.gov/articles/story/pete-blalock-blalock-seafood.html",
+    "last_verified": "2026-12-15",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": [
+      "Saltwater Shrimp",
+      "Oysters"
+    ]
+  },
+  {
+    "id": "fairhope-fish-house-fairhope",
+    "name": "Fairhope Fish House",
+    "type": "seafood",
+    "county": "Baldwin",
+    "city": "Fairhope",
+    "address": "13550 Greeno Road",
+    "zip": "36532",
+    "lat": 30.42063,
+    "lng": -87.88617,
+    "pin_precision": "exact",
+    "categories": [
+      "seafood"
+    ],
+    "crops": [
+      {
+        "crop": "shrimp"
+      },
+      {
+        "crop": "oysters"
+      },
+      {
+        "crop": "blue-crab"
+      },
+      {
+        "crop": "gulf-fish"
+      },
+      {
+        "crop": "flounder"
+      },
+      {
+        "crop": "crawfish"
+      }
+    ],
+    "description": "Retail seafood market on Greeno Road selling day boat catch from its own boats plus crab meat, oysters, shrimp, stone crab claws and seasonal crawfish. Open Thursday through Saturday, with a daily email list of what is for sale and online orders.",
+    "phone": "(251) 373-6200",
+    "email": null,
+    "website": "https://www.fairhopefishhouse.com/",
+    "facebook": "https://www.facebook.com/FairhopeFishHouse",
+    "instagram": "https://www.instagram.com/fairhopefishhouse/",
+    "tiktok": null,
+    "hours": "Thu 10am-5pm; Fri 10am-5pm; Sat 10am-5pm. Thursday through Saturday, 10 am to 5 pm.",
+    "how_to_buy": [
+      "Retail market",
+      "Online orders"
+    ],
+    "sells_at": "",
+    "certified_organic": false,
+    "status": "live",
+    "source": "Fairhope Fish House website",
+    "source_url": "https://www.fairhopefishhouse.com/",
+    "last_verified": "2026-09-29",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": [
+      "Saltwater Shrimp",
+      "Oysters",
+      "Blue Crab",
+      "Gulf Fish",
+      "Crawfish"
+    ],
+    "hours_structured": {
+      "weekly": {
+        "thu": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ]
+      },
+      "note": "Thursday through Saturday, 10 am to 5 pm.",
+      "verified": "2026-09-29"
+    }
+  },
+  {
+    "id": "gulf-shores-seafood-gulf-shores",
+    "name": "Gulf Shores Seafood",
+    "type": "seafood",
+    "county": "Baldwin",
+    "city": "Gulf Shores",
+    "address": "921 Gulf Shores Parkway",
+    "zip": "36542",
+    "lat": 30.25749,
+    "lng": -87.68855,
+    "pin_precision": "exact",
+    "categories": [
+      "seafood"
+    ],
+    "crops": [
+      {
+        "crop": "shrimp"
+      },
+      {
+        "crop": "oysters"
+      },
+      {
+        "crop": "gulf-fish"
+      },
+      {
+        "crop": "flounder"
+      },
+      {
+        "crop": "crawfish"
+      }
+    ],
+    "description": "Retail seafood market selling Gulf shrimp, oysters, snapper, grouper, tuna and flounder, plus crawfish and crab legs. Open seven days a week from 10am to 6pm.",
+    "phone": "(251) 948-8456",
+    "email": "sales@gulfshoresseafood.com",
+    "website": "https://www.gulfshoresseafood.com/",
+    "facebook": "https://www.facebook.com/Gulf-Shores-Seafood-945448022216364/",
+    "instagram": null,
+    "tiktok": null,
+    "hours": "Mon 10am-6pm; Tue 10am-6pm; Wed 10am-6pm; Thu 10am-6pm; Fri 10am-6pm; Sat 10am-6pm; Sun 10am-6pm. Open seven days a week.",
+    "how_to_buy": [
+      "Retail market",
+      "Online orders"
+    ],
+    "sells_at": "",
+    "certified_organic": false,
+    "status": "live",
+    "source": "Gulf Shores Seafood website",
+    "source_url": "https://www.gulfshoresseafood.com/",
+    "last_verified": "2026-09-29",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": [
+      "Saltwater Shrimp",
+      "Oysters",
+      "Gulf Fish",
+      "Crawfish"
+    ],
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      },
+      "open_months": null,
+      "note": "Open seven days a week.",
+      "verified": "2026-09-29"
+    }
+  },
+  {
+    "id": "lartigue-s-seafood-market-fairhope",
+    "name": "Lartigue's Seafood Market",
+    "type": "seafood",
+    "county": "Baldwin",
+    "city": "Fairhope",
+    "address": "420 Eastern Shore Shopping Center, Unit 13",
+    "zip": "36532",
+    "lat": 30.52316,
+    "lng": -87.90285,
+    "pin_precision": "town",
+    "categories": [
+      "seafood"
+    ],
+    "crops": [],
+    "description": "Family run seafood market at 420 Eastern Shore Shopping Center, Unit 13, in Fairhope. Open daily. The former Loxley location is closed.",
+    "phone": "(251) 517-7299",
+    "email": null,
+    "website": "https://thefamouslartigueseafood.com/",
+    "facebook": "https://www.facebook.com/LartigueSeafood",
+    "instagram": "https://www.instagram.com/lartiguesseafood",
+    "tiktok": null,
+    "hours": "Mon 9am-6pm; Tue 9am-6pm; Wed 9am-6pm; Thu 9am-6pm; Fri 9am-6pm; Sat 9am-6pm; Sun 10am-3pm",
+    "how_to_buy": [
+      "Retail market"
+    ],
+    "sells_at": "",
+    "certified_organic": false,
+    "status": "live",
+    "source": "Lartigue's Seafood Market website",
+    "source_url": "https://thefamouslartigueseafood.com/lartigues-seafood-market-fairhope-alabama/",
+    "last_verified": "2026-09-29",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": [],
+    "hours_structured": {
+      "weekly": {
+        "mon": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "tue": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "wed": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "thu": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "fri": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "sat": [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "sun": [
+          [
+            "10:00",
+            "15:00"
+          ]
+        ]
+      },
+      "note": "",
+      "verified": "2026-09-29"
+    }
+  },
+  {
+    "id": "shrimp-on-the-go-seafood-market-foley",
+    "name": "Shrimp on the Go! Seafood Market",
+    "type": "seafood",
+    "county": "Baldwin",
+    "city": "Foley",
+    "address": "20733 Miflin Road Suite C",
+    "zip": "36535",
+    "lat": 30.37031,
+    "lng": -87.66904,
+    "pin_precision": "exact",
+    "categories": [
+      "seafood"
+    ],
+    "crops": [
+      {
+        "crop": "shrimp"
+      },
+      {
+        "crop": "gulf-fish"
+      }
+    ],
+    "description": "Locally owned seafood market on Miflin Road in Foley selling fresh shrimp and fish, with steaming available. Walk in or text an order to the shop phone.",
+    "phone": "251-979-6757",
+    "email": null,
+    "website": "https://shrimponthegoseafood.com/",
+    "facebook": "https://www.facebook.com/shrimpotg",
+    "instagram": "https://www.instagram.com/shrimponthegoseafood",
+    "tiktok": null,
+    "hours": "Open Monday through Sunday; the site does not publish exact times.",
+    "how_to_buy": [
+      "Retail market",
+      "Call ahead"
+    ],
+    "sells_at": "",
+    "certified_organic": false,
+    "status": "live",
+    "source": "Shrimp on the Go! Seafood website",
+    "source_url": "https://shrimponthegoseafood.com/",
+    "last_verified": "2026-09-29",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": [
+      "Saltwater Shrimp",
+      "Gulf Fish"
+    ]
+  },
+  {
+    "id": "country-wagon-farm-market-spanish-fort",
+    "name": "Country Wagon Farm Market",
+    "type": "store",
+    "county": "Baldwin",
+    "city": "Spanish Fort",
+    "address": "9347 Spanish Fort Blvd",
+    "zip": "36527",
+    "lat": 30.677,
+    "lng": -87.86543,
+    "pin_precision": "exact",
+    "categories": [
+      "vegetables",
+      "fruit",
+      "eggs",
+      "honey",
+      "beef",
+      "baked",
+      "flowers",
+      "plants"
+    ],
+    "crops": [
+      {
+        "crop": "eggs"
+      },
+      {
+        "crop": "honey"
+      },
+      {
+        "crop": "beef"
+      },
+      {
+        "crop": "baked-goods"
+      },
+      {
+        "crop": "cut-flowers"
+      },
+      {
+        "crop": "plants"
+      }
+    ],
+    "description": "Roadside farm market on Spanish Fort Boulevard selling locally sourced produce, farm fresh eggs, local honey, locally raised Wagyu beef, baked goods, flowers and plants. Open daily; walk in to buy.",
+    "phone": "(251) 626-9300",
+    "email": null,
+    "website": "https://countrywagonfarmmarket.com/",
+    "facebook": null,
+    "instagram": null,
+    "tiktok": null,
+    "hours": "Open daily.",
+    "how_to_buy": [
+      "Farm stand"
+    ],
+    "sells_at": "",
+    "certified_organic": false,
+    "status": "live",
+    "source": "Country Wagon Farm Market website",
+    "source_url": "https://countrywagonfarmmarket.com/",
+    "last_verified": "2026-09-29",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": [
+      "Eggs",
+      "Honey",
+      "Beef",
+      "Baked Goods",
+      "Flowers",
+      "Plants"
+    ]
+  },
+  {
+    "id": "twisted-lime-market-bay-minette",
+    "name": "Twisted Lime Market",
+    "type": "store",
+    "county": "Baldwin",
+    "city": "Bay Minette",
+    "address": "2501 Hand Ave",
+    "zip": "36507",
+    "lat": 30.8968,
+    "lng": -87.78066,
+    "pin_precision": "road",
+    "categories": [
+      "vegetables",
+      "nuts",
+      "plants",
+      "flowers"
+    ],
+    "crops": [],
+    "description": "Produce market on Hand Avenue in Bay Minette selling fresh vegetables, nuts, plants and cut flowers. Walk in to shop; call for current hours.",
+    "phone": "(251) 494-0424",
+    "email": null,
+    "website": "https://twistedlimemarket.com/",
+    "facebook": "https://www.facebook.com/TwistedLimeMarket",
+    "instagram": "https://www.instagram.com/twistedlimemarket",
+    "tiktok": null,
+    "hours": "",
+    "how_to_buy": [
+      "Farm stand"
+    ],
+    "sells_at": "",
+    "certified_organic": false,
+    "status": "live",
+    "source": "Twisted Lime Market website",
+    "source_url": "https://twistedlimemarket.com/",
+    "last_verified": "2026-09-29",
+    "state": "AL",
+    "added": "2026-12-15",
+    "products": []
   }
 ]
