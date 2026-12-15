@@ -32,6 +32,8 @@ scripts/sync_airtable.py  pulls approved Airtable rows into data/listings.json
 1. Open `Submissions` in Airtable. For each pending row: check the business has a live web or Facebook presence, then either create or update the matching row in `Listings` (set `id` to a slug like `oak-hill-produce`, `status` to `live`, `last_verified` to today) or leave it.
 2. Edit `data/listings.json` (or run `python3 scripts/sync_airtable.py` if you use Airtable), then `SITE_DOMAIN=high-shot.github.io SITE_PATH=/localfood python3 scripts/build_site.py` and push. GitHub Pages redeploys in about a minute.
 
+On the 1st of each month, `.github/workflows/monthly-rebuild.yml` rebuilds the pages for the new month and publishes them. Nothing to do unless it fails.
+
 Every quarter: filter `Listings` where `last_verified` is older than 6 months, email each vendor with an email on file, flip non-responders to `pending`.
 
 ## Data notes

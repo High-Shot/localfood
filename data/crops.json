@@ -1,0 +1,934 @@
+{
+ "_note": "Central crop table. months null = year-round. months_source: site = carried from the previous SEASON table; estimate = Gulf Coast estimate to review; per-listing crops[].months overrides.",
+ "crops": [
+  {
+   "slug": "strawberries",
+   "label": "Strawberries",
+   "category": "berries",
+   "months": [
+    3,
+    4,
+    5
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "blueberries",
+   "label": "Blueberries",
+   "category": "berries",
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "blackberries",
+   "label": "Blackberries",
+   "category": "berries",
+   "months": [
+    5,
+    6
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "peaches",
+   "label": "Peaches",
+   "category": "fruit",
+   "months": [
+    5,
+    6
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "plums",
+   "label": "Plums",
+   "category": "fruit",
+   "months": [
+    5,
+    6
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "satsumas",
+   "label": "Satsumas",
+   "category": "citrus",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "pecans",
+   "label": "Pecans",
+   "category": "nuts",
+   "months": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "muscadines",
+   "label": "Muscadine grapes",
+   "category": "fruit",
+   "months": [
+    8,
+    9
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "sweet-corn",
+   "label": "Sweet corn",
+   "category": "vegetables",
+   "months": [
+    6,
+    7
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "tomatoes",
+   "label": "Tomatoes",
+   "category": "vegetables",
+   "months": [
+    5,
+    6,
+    7,
+    10,
+    11
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "watermelon",
+   "label": "Watermelon",
+   "category": "fruit",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "cantaloupe",
+   "label": "Cantaloupe",
+   "category": "fruit",
+   "months": [
+    6,
+    7
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "pumpkins",
+   "label": "Pumpkins",
+   "category": "vegetables",
+   "months": [
+    10
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "peas",
+   "label": "Peas",
+   "category": "vegetables",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "okra",
+   "label": "Okra",
+   "category": "vegetables",
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "squash",
+   "label": "Squash",
+   "category": "vegetables",
+   "months": [
+    5,
+    6,
+    7,
+    10
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "cucumbers",
+   "label": "Cucumbers",
+   "category": "vegetables",
+   "months": [
+    5,
+    6,
+    7
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "greens",
+   "label": "Greens",
+   "category": "vegetables",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "sweet-potatoes",
+   "label": "Sweet potatoes",
+   "category": "vegetables",
+   "months": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "peppers",
+   "label": "Peppers",
+   "category": "vegetables",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "pears",
+   "label": "Pears",
+   "category": "fruit",
+   "months": [
+    8,
+    9
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "cut-flowers",
+   "label": "Fresh cut flowers",
+   "category": "flowers",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "shrimp",
+   "label": "Shrimp",
+   "category": "seafood",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "oysters",
+   "label": "Oysters",
+   "category": "seafood",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "lettuce",
+   "label": "Lettuce",
+   "category": "vegetables",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "boiled-peanuts",
+   "label": "Boiled peanuts",
+   "category": "nuts",
+   "months": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "months_source": "site"
+  },
+  {
+   "slug": "figs",
+   "label": "Figs",
+   "category": "fruit",
+   "months": [
+    7,
+    8
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "mayhaws",
+   "label": "Mayhaws",
+   "category": "fruit",
+   "months": [
+    4,
+    5
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "kumquats",
+   "label": "Kumquats",
+   "category": "citrus",
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "lemons",
+   "label": "Lemons",
+   "category": "citrus",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "grapefruit",
+   "label": "Grapefruit",
+   "category": "citrus",
+   "months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "oranges",
+   "label": "Oranges",
+   "category": "citrus",
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "persimmons",
+   "label": "Persimmons",
+   "category": "fruit",
+   "months": [
+    10,
+    11
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "pomegranates",
+   "label": "Pomegranates",
+   "category": "fruit",
+   "months": [
+    9,
+    10
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "loquats",
+   "label": "Loquats",
+   "category": "fruit",
+   "months": [
+    3,
+    4
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "apples",
+   "label": "Apples",
+   "category": "fruit",
+   "months": [
+    7,
+    8
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "snap-beans",
+   "label": "Snap beans",
+   "category": "vegetables",
+   "months": [
+    5,
+    6,
+    10,
+    11
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "butterbeans",
+   "label": "Butterbeans",
+   "category": "vegetables",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "eggplant",
+   "label": "Eggplant",
+   "category": "vegetables",
+   "months": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "onions",
+   "label": "Onions",
+   "category": "vegetables",
+   "months": [
+    4,
+    5,
+    6
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "garlic",
+   "label": "Garlic",
+   "category": "vegetables",
+   "months": [
+    5,
+    6
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "potatoes",
+   "label": "Potatoes",
+   "category": "vegetables",
+   "months": [
+    5,
+    6
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "cabbage",
+   "label": "Cabbage",
+   "category": "vegetables",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "broccoli",
+   "label": "Broccoli",
+   "category": "vegetables",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "cauliflower",
+   "label": "Cauliflower",
+   "category": "vegetables",
+   "months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "collards",
+   "label": "Collards",
+   "category": "vegetables",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "turnips",
+   "label": "Turnips",
+   "category": "vegetables",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "radishes",
+   "label": "Radishes",
+   "category": "vegetables",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "carrots",
+   "label": "Carrots",
+   "category": "vegetables",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "beets",
+   "label": "Beets",
+   "category": "vegetables",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "spinach",
+   "label": "Spinach",
+   "category": "vegetables",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "kale",
+   "label": "Kale",
+   "category": "vegetables",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "zucchini",
+   "label": "Zucchini",
+   "category": "vegetables",
+   "months": [
+    5,
+    6,
+    7,
+    10
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "field-corn",
+   "label": "Field corn",
+   "category": "vegetables",
+   "months": [
+    7,
+    8
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "sunflowers",
+   "label": "Sunflowers",
+   "category": "flowers",
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "blue-crab",
+   "label": "Blue crab",
+   "category": "seafood",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "crawfish",
+   "label": "Crawfish",
+   "category": "seafood",
+   "months": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "gulf-fish",
+   "label": "Gulf fish",
+   "category": "seafood",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "flounder",
+   "label": "Flounder",
+   "category": "seafood",
+   "months": [
+    9,
+    10,
+    11
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "mullet",
+   "label": "Mullet",
+   "category": "seafood",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "raw-peanuts",
+   "label": "Green peanuts",
+   "category": "nuts",
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "muscadine-wine",
+   "label": "Muscadine wine",
+   "category": "pantry",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "peanuts",
+   "label": "Peanuts",
+   "category": "nuts",
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "mushrooms",
+   "label": "Mushrooms",
+   "category": "vegetables",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "microgreens",
+   "label": "Microgreens",
+   "category": "vegetables",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "herbs",
+   "label": "Herbs",
+   "category": "herbs",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "eggs",
+   "label": "Eggs",
+   "category": "eggs",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "honey",
+   "label": "Honey",
+   "category": "honey",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "beef",
+   "label": "Beef",
+   "category": "beef",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "pork",
+   "label": "Pork",
+   "category": "pork",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "chicken",
+   "label": "Chicken",
+   "category": "chicken",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "lamb",
+   "label": "Lamb",
+   "category": "lamb",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "goat",
+   "label": "Goat",
+   "category": "lamb",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "turkey",
+   "label": "Turkey",
+   "category": "chicken",
+   "months": [
+    11
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "quail",
+   "label": "Quail and quail eggs",
+   "category": "eggs",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "milk",
+   "label": "Milk",
+   "category": "dairy",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "cheese",
+   "label": "Cheese",
+   "category": "dairy",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "butter",
+   "label": "Butter",
+   "category": "dairy",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "ice-cream",
+   "label": "Ice cream",
+   "category": "dairy",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "baked-goods",
+   "label": "Baked goods",
+   "category": "baked",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "jams-jellies",
+   "label": "Jams and jellies",
+   "category": "pantry",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "pickles",
+   "label": "Pickles and relishes",
+   "category": "pantry",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "salsa",
+   "label": "Salsa",
+   "category": "pantry",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "sauces",
+   "label": "Sauces and condiments",
+   "category": "pantry",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "syrup",
+   "label": "Cane and sorghum syrup",
+   "category": "pantry",
+   "months": [
+    11,
+    12
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "spices",
+   "label": "Dry rubs and spices",
+   "category": "pantry",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "candy",
+   "label": "Candy and confections",
+   "category": "pantry",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "grits-cornmeal",
+   "label": "Grits, cornmeal and flour",
+   "category": "pantry",
+   "months": null,
+   "months_source": "year-round"
+  },
+  {
+   "slug": "plants",
+   "label": "Plants and seedlings",
+   "category": "plants",
+   "months": [
+    3,
+    4,
+    5,
+    9,
+    10
+   ],
+   "months_source": "estimate"
+  },
+  {
+   "slug": "csa-shares",
+   "label": "CSA shares",
+   "category": "pantry",
+   "months": null,
+   "months_source": "year-round"
+  }
+ ]
+}
